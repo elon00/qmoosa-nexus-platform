@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qmoosa_nexus_platform_curve_price_nonzero
+#print axioms qmoosa_nexus_platform_unauthorized_disburse_rejected
+#print axioms qmoosa_nexus_platform_over_reserve_disburse_rejected
+#print axioms qmoosa_nexus_platform_disburse_conserves_reserve
+end LeanVerify
